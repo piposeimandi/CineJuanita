@@ -1,4 +1,4 @@
-# Pelis Juanitas Kids
+# CineJuanita
 
 Aplicación Android (Kotlin) que muestra el sitio Pelis Juanitas dentro de un
 WebView controlado, pensada para una tablet Lenovo con Android 16 usada por una

@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.pelisjuanitaskids.app"
+    namespace = "com.cinejuanita.app"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.pelisjuanitaskids.app"
+        applicationId = "com.cinejuanita.app"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

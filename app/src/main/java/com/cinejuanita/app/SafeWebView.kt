@@ -1,4 +1,4 @@
-package com.pelisjuanitaskids.app
+package com.cinejuanita.app
 
 import android.util.Log
 import android.view.View

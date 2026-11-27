@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Pelis Juanitas Kids</string>
+    <string name="app_name">CineJuanita</string>
     <string name="error_no_connection">No se pudo cargar la página. Revisá tu conexión a internet e intentá de nuevo.</string>
     <string name="error_blocked">Este contenido no está permitido.</string>
     <string name="retry">Reintentar</string>
